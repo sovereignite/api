@@ -9,7 +9,7 @@ package sovereignite.v1;
 import "google/protobuf/empty.proto";
 import "google/protobuf/timestamp.proto";
 
-option go_package = "github.com/sovereignite/api/v1;sovereignitev1";
+option go_package = "github.com/sovereignite/signal/v1;sovereignitev1";
 
 service Identity {
   rpc GetIdentity(google.protobuf.Empty) returns (IdentityResponse);

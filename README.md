@@ -1,6 +1,6 @@
 # Sovereignite API
 
-`github.com/sovereignite/api` holds the Sovereignite gRPC/protobuf API
+`github.com/sovereignite/signal` holds the Sovereignite gRPC/protobuf API
 definitions — the wire contract shared by every Sovereignite service (identity,
 discovery, trust, bootstrap, key validation). The protobuf schema lives in
 `v1/sovereignite.proto`; the generated Go bindings (protobuf message types and

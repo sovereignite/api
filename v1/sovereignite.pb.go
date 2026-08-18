@@ -1980,7 +1980,7 @@ const file_v1_sovereignite_proto_rawDesc = "" +
 	"\x0eStartBootstrap\x12&.sovereignite.v1.StartBootstrapRequest\x1a\x16.google.protobuf.Empty2\xba\x01\n" +
 	"\rKeyValidation\x12X\n" +
 	"\vValidateKey\x12#.sovereignite.v1.ValidateKeyRequest\x1a$.sovereignite.v1.ValidateKeyResponse\x12O\n" +
-	"\bIssueJWT\x12 .sovereignite.v1.IssueJWTRequest\x1a!.sovereignite.v1.IssueJWTResponseB/Z-github.com/sovereignite/api/v1;sovereignitev1b\x06proto3"
+	"\bIssueJWT\x12 .sovereignite.v1.IssueJWTRequest\x1a!.sovereignite.v1.IssueJWTResponseB/Z-github.com/sovereignite/signal/v1;sovereignitev1b\x06proto3"
 
 var (
 	file_v1_sovereignite_proto_rawDescOnce sync.Once

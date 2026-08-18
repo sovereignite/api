@@ -1,4 +1,4 @@
-module github.com/sovereignite/api
+module github.com/sovereignite/signal
 
 go 1.26.5
 

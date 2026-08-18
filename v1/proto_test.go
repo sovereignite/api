@@ -18,7 +18,7 @@ const (
 	protocVersion          = "35.1"
 	protocGenGoVersion     = "v1.36.11"
 	protocGenGoGrpcVersion = "v1.6.2"
-	modulePath             = "github.com/sovereignite/api"
+	modulePath             = "github.com/sovereignite/signal"
 	protoSource            = "v1/sovereignite.proto"
 	protoSHA256            = "b19b417bcd7ee72bb1a8a7b98e4da991af8c867ad5e6e188be23102c4a099dd4"
 )
